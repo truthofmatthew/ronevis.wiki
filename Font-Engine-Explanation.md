@@ -1,5 +1,8 @@
 The [MTextView](https://github.com/mtkarimi/ronevis/blob/main/app/src/main/java/fragments/views/MTextView.java) class is an advanced custom view for rendering text with support for Persian and Arabic fonts, along with extensive styling options such as gradients, shadows, and texture fills. This document aims to provide a deep technical understanding of its implementation for Android developers.
 
+![image](https://github.com/mtkarimi/ronevis/assets/3770570/9e7cee4a-ed31-4fbc-a63f-a460db05b96f)
+
+
 ### Overview
 
 `MTextView` extends `View` and is designed to provide a highly customizable text view with features not available in the standard Android `TextView`. It supports complex rendering scenarios, including text effects and custom font rendering, particularly focusing on languages with complex glyphs like Persian and Arabic.
